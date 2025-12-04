@@ -1,0 +1,108 @@
+.subcon{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 200, 0);
+    padding: 25px ;
+    align-items: center;
+}
+.bar{
+    display: flex;
+    gap: 12px;
+}
+.subcon a {
+    color: black;
+    text-decoration: none;
+    font-weight: bolder;
+}
+.carte{
+    display: flex;
+    min-width: 1000px;
+    max-width: 800px;
+    min-height: 300px;
+    max-height: 400px;
+    background-color: rgb(164, 139, 139);
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+}
+.de-mesa{
+     min-height: 300px;
+    max-height: 300px;
+}
+.logo{
+    height: auto;
+    width: 100%;
+    image-rendering: crisp-edges;
+    transform: none;
+    filter: none;
+}
+h1{
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(47, 102, 190);
+    font-style: oblique;
+
+}
+span{
+    color: blue;
+}
+p{
+    color: rgb(31, 40, 70);
+    width: 60%;
+    border: auto ;
+    font-size: 1.2rem;
+
+}
+.div1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.div2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+.div2 p{
+    width: 100%;
+}
+h2{
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(47, 102, 190);
+    font-style: oblique;
+
+}
+.messa{
+    display: flex;
+    align-items: normal;
+   
+}
+.notre-messa{
+    text-align: left;
+     border-left: 80px;
+}
+.mess-s{
+    font-weight: bold;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.div3{
+    background-color: #dfe3f3;
+    display: flex;
+    width: 90%;
+    border-radius: 20px;
+    padding: 35px;
+}
+.messa2{
+    display: flex;
+    flex-direction: column;
+    
+}
+.group1{
+    background-color: aqua;
+    width: 100%;
+}
